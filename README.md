@@ -6,8 +6,6 @@ This project uses public GTFS timetable data to calculate travel times between r
 
 The repository also includes a reusable pipeline for calculating and visualizing travel times from any GTFS timetable dataset.
 
-**Try the web map:** https://traveltimes.up.railway.app/
-
 <p align="center">
   <img src="data/example.png" alt="Project preview" width="1300">
 </p>
